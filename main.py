@@ -3,7 +3,7 @@
 import os
 from pathlib import Path
 
-LINE = "u up? stop flipping me to the cold side, Gerald the drool puddle lives there now."
+LINE = "u up? third flip tonight. gerald the drool puddle is back under your cheek and he's cold now."
 
 
 def check(text: str) -> None:
